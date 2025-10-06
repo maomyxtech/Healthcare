@@ -1,0 +1,123 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+}
+:root{
+    --bs-primary:#ffff !important;
+    --bs-secondary:#f7f9fa !important;
+    --bs-icon-hover-bg:#1b4bcd !important;
+    --bs-icon-hover-color:#dc3545 !important;   
+    
+}
+.nav-link{
+    font-size: 18px;
+    font-weight: 600;
+    color: #000 !important;
+    margin-right: 20px; 
+}
+.nav-link:hover{
+    color: #2664eb !important;
+}
+.active{
+    color: #2664eb !important;
+}
+.btn-nav:hover{
+    background-color: #1b4bcd !important;
+}
+.herobaner{
+    background: #1F71CF;
+background: linear-gradient(90deg,rgba(31, 113, 207, 1) 0%, rgba(20, 131, 168, 1) 56%, rgba(15, 145, 141, 1) 90%);
+}
+.text-hero{
+    color: #fff;
+    font-size: 4rem !important;
+    font-weight: 700 !important;
+}
+.mt-h{
+    margin-top: 15vh !important;
+}
+.mt-y{
+    margin-top: 5vh !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    background-color: rgba(255, 255, 255, 0.1) !important;
+}
+.btn-outline{   
+    border: 2px solid #fff !important;
+}
+.bt-2 ,.bt-1{
+    margin-top: 15px !important;
+}
+.btn-o:hover{
+    background-color: #fff !important;
+    color: #2664eb !important;
+    border: 2px solid #fff !important;
+
+}
+.ht-1:hover{
+    background-color: #fff !important;
+    color: #2664eb !important;
+    border: 2px solid #fff !important;
+
+}
+
+.icon-link:hover{
+    background-color: var(--bs-icon-hover-bg)  !important;
+   
+}
+.icon-link-2:hover{
+    background-color: var(--bs-icon-hover-color)  !important;
+}
+.i-2:hover{
+    color: #fff !important;
+}   
+.i-1:hover{
+    color: #fff !important;
+}
+
+.icon-link-3:hover{
+    background-color: #0d9488 !important;
+   
+}
+.icon-link-4:hover{
+    background-color: #059669 !important;
+   
+}
+.icon-link-5:hover{
+    background-color: #9333ea !important;
+   
+}
+.icon-link-6:hover{
+    background-color: #ea580c !important;
+   
+}
+.icon-link-1:hover{
+    background-color: #1b4bcd !important;
+}
+.card-link{
+    border-radius: 15px !important;
+    background-color: rgb(249, 249, 249) !important;
+    transition: transform 0.3s ease;
+}
+.card-link:hover{
+    background-color: #fff !important;
+    transform: translateY(-10px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    
+}
+.btn-p:hover{
+    transform: translateY(-5px);
+    transition: transform 0.40s ease;
+}
+.f-link{
+    color: #fff !important;
+    font-size: 1.5rem !important;
+}
+.f-link:hover{
+    color: #2664eb !important;
+}
